@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>农场计划</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;background:linear-gradient(175deg,#8fd4ef,#c5ecf4 50%,#fff2cf 110%);color:#314d44}
+canvas{display:block;touch-action:none;cursor:grab;outline:none}
+canvas:active{cursor:grabbing}
+#reset{position:fixed;right:18px;bottom:122px;width:42px;height:42px;padding:0;border-radius:50%}
+body>p{position:fixed;inset:40% 12%;text-align:center;line-height:1.9}
+</style>
+<link rel="stylesheet" href="./play.css">
+</head>
+<body>
+<canvas aria-label="农场计划。拖动旋转，滚轮或双指缩放，双击聚焦，按空格回到全景。" tabindex="0"></canvas>
+<button id="reset" hidden aria-label="回到全景" title="回到全景">
+<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V5Q3 3 5 3H9M15 3H19Q21 3 21 5V9M21 15V19Q21 21 19 21H15M9 21H5Q3 21 3 19V15"/><circle cx="12" cy="12" r="4"/></svg>
+</button>
+<div id="hud"></div>
+<aside id="panel" aria-label="农场手册" hidden></aside>
+<div id="notice" role="status" hidden></div>
+<script type="module" src="./play.js"></script>
+<script type="module" src="./farm.js"></script>
+</body>
+</html>
